@@ -1,3 +1,5 @@
+**Now TX16S MK3 Version Available**
+
 Overview
 
 Post Flight Review V2 is an enhanced version of the original Post Flight Review widget, built on the same proven telemetry tracking logic but redesigned with a more user-friendly and visually intuitive interface. This EdgeTX Lua widget helps pilots analyze and review flight performance after landing by monitoring up to eight telemetry parameters and recording their minimum and maximum values throughout the flight.
